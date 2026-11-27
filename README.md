@@ -78,6 +78,16 @@ colotcook --resume latest /status
 
 </div>
 
+```mermaid
+flowchart LR
+  CLI["crates/cli (REPL & CLI Entry)"] --> Runtime["crates/runtime (Agent Loop, Sessions & MCP)"]
+  Runtime --> API["crates/api (Claude, OpenAI, Gemini, xAI, Ollama)"]
+  Runtime --> Tools["crates/tools (19 Built-in Tools)"]
+  Runtime --> Commands["crates/commands (15 Slash Commands)"]
+  Runtime --> Plugins["crates/plugins (Hook Lifecycle)"]
+  Runtime --> Telemetry["crates/telemetry (Cost & Usage Tracing)"]
+```
+
 ColotCook is organized as a Rust workspace with 7 crates and 40+ modules:
 
 ```
@@ -291,7 +301,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ## License
 
-MIT
+Licensed under the [MIT License](./LICENSE).
 
 ---
 
