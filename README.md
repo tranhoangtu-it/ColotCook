@@ -35,9 +35,18 @@ Multi-provider support (Claude, GPT, Gemini, Grok, Ollama) · 19 built-in tools 
 
 <div align="center">
 
+![ColotCook Quickstart Card](assets/quickstart-demo.svg)
+
 ![ColotCook Demo](assets/demo.gif)
 
 </div>
+
+**Build once and run locally or across 5 providers in one command:**
+
+```bash
+git clone https://github.com/tranhoangtu-it/ColotCook.git && cd ColotCook && cargo build --release
+./target/release/colotcook --model ollama:llama3 "fix the bug in src/parser.rs"
+```
 
 **Explain code, fix bugs, review PRs — all from your terminal:**
 

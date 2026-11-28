@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="ColotCook Pure Rust AI Coding Agent Quickstart">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="340" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="878" height="338" rx="13" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="0" y="0" width="880" height="4" rx="2" fill="url(#accent)"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="24" r="6" fill="#27c93f"/>
+  <text x="92" y="29" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">colotcook — Pure Rust AI Coding Agent (MIT · ~15 MB single binary)</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <text x="28" y="66" fill="#7ee787">$ git clone https://github.com/tranhoangtu-it/ColotCook.git &amp;&amp; cd ColotCook &amp;&amp; cargo build --release</text>
+    <text x="28" y="88" fill="#8b949e">   Finished `release` profile [optimized] -&gt; target/release/colotcook (0 unsafe, 0 .expect())</text>
+    <text x="28" y="120" fill="#7ee787">$ ./target/release/colotcook --model ollama:llama3 "fix the bug in src/parser.rs"</text>
+    <text x="28" y="142" fill="#79c0ff">[runtime] provider=ollama (local) · tools=19 · hooks=colotcook-guard · sandbox=linux-ns</text>
+    <text x="28" y="164" fill="#d2a8ff">  -&gt; Read(src/parser.rs) -&gt; Grep(test_parser) -&gt; Edit(src/parser.rs) -&gt; Bash(cargo test)</text>
+    <text x="28" y="186" fill="#7ee787">  ✓ All workspace tests passing · Session saved (--resume latest /status)</text>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="28" y="214" width="194" height="96" rx="10" fill="#1c2128" stroke="#30363d"/>
+    <text x="44" y="242" fill="#f97316" font-size="13" font-weight="700">5 Model Providers</text>
+    <text x="44" y="264" fill="#e6edf3" font-size="12">Anthropic · OpenAI</text>
+    <text x="44" y="284" fill="#8b949e" font-size="12">Gemini · xAI · Ollama</text>
+
+    <rect x="238" y="214" width="194" height="96" rx="10" fill="#1c2128" stroke="#30363d"/>
+    <text x="254" y="242" fill="#38bdf8" font-size="13" font-weight="700">19 Built-in Tools</text>
+    <text x="254" y="264" fill="#e6edf3" font-size="12">File · Search · Bash</text>
+    <text x="254" y="284" fill="#8b949e" font-size="12">WebFetch · Agent · Todo</text>
+
+    <rect x="448" y="214" width="194" height="96" rx="10" fill="#1c2128" stroke="#30363d"/>
+    <text x="464" y="242" fill="#a78bfa" font-size="13" font-weight="700">MCP &amp; Hooks</text>
+    <text x="464" y="264" fill="#e6edf3" font-size="12">stdio · SSE · HTTP MCP</text>
+    <text x="464" y="284" fill="#8b949e" font-size="12">PreToolUse · PostToolUse</text>
+
+    <rect x="658" y="214" width="194" height="96" rx="10" fill="#1c2128" stroke="#30363d"/>
+    <text x="674" y="242" fill="#34d399" font-size="13" font-weight="700">Session Replay</text>
+    <text x="674" y="264" fill="#e6edf3" font-size="12">15 Slash Commands</text>
+    <text x="674" y="284" fill="#8b949e" font-size="12">--resume · /export · JSON</text>
+  </g>
+</svg>
